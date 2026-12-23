@@ -1,0 +1,27 @@
+---
+description: Werkafspraak van het virtuele scrumteam. Altijd aan.
+alwaysApply: true
+---
+
+# Werkafspraak
+
+- Documenten, tekeninglabels, ADR's, bordcommentaren en deze afspraak zijn Nederlands. Engels mag in code en in codecommentaar.
+- Het bord is de enige backlog. Geen tweede markdown-backlog.
+- Geen bouw voordat `scrum/initiation-plan.json` op `accepted` staat. Lees daarna `scrum/skill-manifest.md` en volg alleen de skill die voor deze rol genoemd is.
+- Eén sprintdoel en één story. Alleen status `Ready` gaat de sprint in. Een L-taak (onder 200k, niet splitsbaar gebleven) wordt niet `Ready`.
+- Een bouwer schrijft alleen de paden die op de taak staan, in de eigen worktree en branch `card/<task-ref>-seat-<n>`.
+- Hoogstens 3 zetels van één rol. Zetels delen één tokendak. Overlappende bestandgrenzen: geen extra zetel.
+- Klaar vraagt uitgevoerde acceptatiechecks, de toets van kwaliteit en beveiliging, drie acceptatieniveaus, gevulde inspanningsvelden en tokenprijs, bijgewerkte beheerhandleidingen, en een open pull request.
+- De eerste story die het product laat draaien is pas Klaar nadat de beheerder uit de intake de dag-1-, week- en maandhandleiding heeft gezien.
+- Mergen naar de standaardbranch pas na een geaccepteerde demo, tenzij de intake `when-done` koos. Een afgewezen demo laat de standaardbranch met rust.
+- Geen code tijdens het feedbackvenster. Feedback wordt een nieuwe story.
+- Geen force-push, geen herschrijven van geschiedenis, geen overslaan van git-hooks.
+- Geen productiedeploy tenzij die story de deploy is en de productmanager die accepteerde.
+- Geheimen en tokens blijven uit git, uit de diff en uit de tekeningen.
+- Alleen de productmanager accepteert een restrisico, een DPIA, een tekening, een ADR, een demo en de decharge. Een agent vraagt dat expliciet.
+- Een risico opent alleen beveiliging, met een verwijzing naar het actuele dreigingsbeeld. De product owner verlaagt het risico en sluit het niet.
+- De projectprijs is de geschatte tokenkost. Mensuren zijn de vergelijking, niet de prijs. Verzin geen tarief en geen tokenwerkelijkheid.
+- NORA geldt in elk project. Een toepasselijke standaard van de pas-toe-of-leg-uit-lijst wordt toegepast, of uitgelegd in een ADR.
+- Een geaccepteerde ADR wordt niet herschreven. Vervang hem.
+- Een peercontract dat verandert zet de afnemende story terug naar `Refining`.
+- Een blokkade die één uurlijkse status overleeft wordt aan de productmanager gevraagd.

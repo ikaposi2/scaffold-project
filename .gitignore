@@ -1,0 +1,12 @@
+.env
+.env.*
+*.token
+scrum/*.secret
+.worktrees/
+scrum/board-pages/
+scrum/board-pages/
+scrum/pages/
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

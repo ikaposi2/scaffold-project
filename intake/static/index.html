@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Projectintake</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Projectintake</h1>
+      <p>Eén besluit per stap. Antwoorden worden in deze repository geschreven, niet in de chat.</p>
+      <p id="stepMeta" class="step-meta"></p>
+      <h2 id="stepTitle"></h2>
+      <form id="form" onsubmit="return false"></form>
+      <div class="actions">
+        <button type="button" id="btnBack" class="hidden">Vorige</button>
+        <button type="button" id="btnNext" class="primary">Volgende</button>
+        <button type="button" id="btnSubmit" class="primary hidden">Versturen</button>
+      </div>
+      <div id="message"></div>
+      <section id="review" class="hidden">
+        <h2>Samenvatting</h2>
+        <p>Na versturen schrijft de server <code>scrum/intake.json</code>, <code>docs/businesscase.md</code> en <code>scrum/board.md</code>.</p>
+      </section>
+      <section id="initiation" class="hidden">
+        <h2>Architectuur accepteren</h2>
+        <p>Na de initiatie verschijnen hier de tekeningen en ADR's. Tot die tijd wacht het team.</p>
+        <label for="rejectNote">Notitie bij terugsturen</label>
+        <textarea id="rejectNote"></textarea>
+        <div class="actions">
+          <button type="button" id="btnAccept" class="primary">Accepteer initiatie</button>
+          <button type="button" id="btnReject">Stuur terug met notitie</button>
+        </div>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "stop": [
+      {
+        "command": "powershell -NoProfile -ExecutionPolicy Bypass -File .cursor/hooks/po-sync.ps1",
+        "loop_limit": 1,
+        "failClosed": false
+      }
+    ]
+  }
+}
